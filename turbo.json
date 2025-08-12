@@ -8,6 +8,10 @@
     "my-utils#build": {
       "dependsOn": ["^build"],
       "outputs": ["dist/**"]
+    },
+    "my-app#dev": {
+      "cache": false,
+      "persistent": true
     }
   }
 }
